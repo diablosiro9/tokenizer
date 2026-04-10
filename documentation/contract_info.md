@@ -10,17 +10,12 @@
 
 ## Adresse du smart contract
 
-```
-[À REMPLIR APRÈS DÉPLOIEMENT]
-```
-0x4De0C2f58203EdA48B3fE83670D461Ef761E161C
-
 0x4de0c2f58203eda48b3fe83670d461ef761e161c
 ---
 
 ## Lien Etherscan
 
-https://sepolia.etherscan.io/address/[ADRESSE_DU_CONTRAT]
+https://sepolia.etherscan.io/address/0x4de0c2f58203eda48b3fe83670d461ef761e161c
 
 ---
 

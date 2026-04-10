@@ -1,0 +1,15 @@
+https://cloud.google.com/application/web3/faucet/ethereum/sepolia 
+
+pour ma premiere transac 
+
+https://remix.ethereum.org/#lang=en&optimize&runs=200&evmVersion&version=soljson-v0.8.20+commit.a1b79de6.js
+
+pour compile mon .sol et deploy mon contract 
+
+https://sepolia.etherscan.io/verifyContract-solc?a=0x4de0c2f58203eda48b3fe83670d461ef761e161c&c=v0.8.20%2bcommit.a1b79de6&lictype=3
+
+pour verifier mon contrat apres avoir obtenu ses details
+
+https://sepolia.etherscan.io/address/0x4de0c2f58203eda48b3fe83670d461ef761e161c#writeContract
+
+pour lire et ecrire dans le contrat, voir sold ou faire transfert
